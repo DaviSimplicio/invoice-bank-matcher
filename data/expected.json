@@ -1,0 +1,16 @@
+{
+  "originals": 6,
+  "overlap_replays": 1,
+  "balances": {
+    "A1": 0,
+    "A2": 4000,
+    "B1": 10000,
+    "C1": 6000
+  },
+  "unresolved_before_review": [
+    "wire-a",
+    "wire-c"
+  ],
+  "unapplied_minor": 0,
+  "outstanding_minor": 20000
+}
